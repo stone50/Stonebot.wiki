@@ -114,9 +114,19 @@ Permission: Viewer
 
 Togglable: Yes
 
-Sends a chat message containing a cat eating a crayon along with the total number of times this command has been used.
+Sends a chat message containing a cat eating a crayon along with the total number of times this command has been used without the cat barfing. The cat is more likely to barf the more frequently this command is used.
 
 Example: `!feed`
+
+## !feedrecord
+
+Permission: Viewer
+
+Togglable: Yes
+
+Sends a chat message containing the highest number of consecutive !feed commands used before the cat barfed, as well as the chatter who got the record.
+
+Example: `!feedrecord`
 
 ## !hug
 
