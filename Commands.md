@@ -147,3 +147,14 @@ Togglable: Yes
 Sends a chat message containing a thank you message to the chatter.
 
 Example: `!lurk`
+
+
+## !discord
+
+Permission: Viewer
+
+Togglable: Yes
+
+Sends a chat message containing a Discord server invite link to the chatter.
+
+Example: `!discord`
