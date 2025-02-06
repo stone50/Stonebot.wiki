@@ -158,3 +158,13 @@ Togglable: Yes
 Sends a chat message containing a Discord server invite link to the chatter.
 
 Example: `!discord`
+
+## !yt
+
+Permission: Viewer
+
+Togglable: Yes
+
+Sends a chat message containing a YouTube channel link to the chatter.
+
+Example: `!yt`
